@@ -1,0 +1,99 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor de la calculadora */
+.calculadora {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 300px;
+}
+
+/* Pantalla de resultados */
+#pantalla {
+  width: 100%;
+  height: 50px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+/* Rejilla de botones */
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Estilo base de botones */
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* Hover general */
+button:hover {
+  background: #45a049;
+}
+
+/* Botones de operadores */
+.operador {
+  background: #f39c12;
+}
+
+.operador:hover {
+  background: #e67e22;
+}
+
+/* Botón de igual */
+.igual {
+  background: #e74c3c;
+}
+
+.igual:hover {
+  background: #c0392b;
+}
+
+/* Botón de limpiar */
+.clear {
+  grid-column: span 4;
+  background: #95a5a6;
+}
+
+.clear:hover {
+  background: #7f8c8d;
+}
+
+/* Accesibilidad: etiqueta oculta visualmente */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
